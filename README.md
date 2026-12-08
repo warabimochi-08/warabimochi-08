@@ -19,7 +19,7 @@ something real. I use Claude Code every day, both at work and in my personal pro
 
 ## What I'm building
 
-- **TalkMynd** — a "think-out-loud" memo app that turns your stream of thoughts into a mind map.
+- **[TalkMynd](https://talkmynd.talkmynd.workers.dev/)** — a "think-out-loud" memo app that turns your stream of thoughts into a mind map.
   Web (Expo Web) and Windows (Electron).
 - **Small Android apps** — a handful of everyday utilities and playful apps built with Expo.
 
